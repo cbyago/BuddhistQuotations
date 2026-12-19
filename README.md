@@ -23,8 +23,10 @@ The repository is organized by language and month to facilitate future translati
 
 ## Data Format
 
-Each month file contains an array of days. Each day contains an array of quotes to accommodate dates with multiple sources.
+Each month file contains the month's number and name and an array of days. Each day contains an array of quotes to accommodate dates with multiple sources.
 
+* **month_number**: Integer (1-12).
+* **month_name**: Month name in the file's language.
 * **day**: Integer (1-31).
 * **quotes**: Array of quote objects.
 * **text**: The quotation content.

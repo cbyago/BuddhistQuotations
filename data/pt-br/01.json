@@ -1,5 +1,6 @@
 {
-  "month": "Janeiro",
+  "month_number": 1,
+  "month_name": "Janeiro",
   "days": [
     {
       "day": 1,
